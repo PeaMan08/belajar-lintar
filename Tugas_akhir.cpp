@@ -160,7 +160,7 @@ int partisiNIM(mahasiswa* arr, int low, int high) {
                     break;
                 }
                 cout << "\n-- CARI MAHASISWA --\n";
-                // WAJIB SORT NIM SEBELUM BINARY SEARCH
+                // Sorting sebelum Binary search
                 quicksortNIM(mhs, 0, jumlahData - 1); 
                 
                 string targetNIM;
@@ -192,18 +192,18 @@ int partisiNIM(mahasiswa* arr, int low, int high) {
                     break;
                 }
                 cout << "\n-- HAPUS DATA --\n";
-                // WAJIB SORT NIM SEBELUM BINARY SEARCH
+                // Sorting sebelum Binary search
                 quicksortNIM(mhs, 0, jumlahData - 1); 
                 
                 string targetNIM;
                 cout << "Masukkan NIM mahasiswa yang ingin dihapus: ";
                 getline(cin, targetNIM);
 
-                // Cari lokasi data menggunakan Binary Search biar super cepat
+                // Cari lokasi data menggunakan Binary Search 
                 int indexHapus = binary(mhs, 0, jumlahData - 1, targetNIM);
 
                 if (indexHapus != -1) {
-                    // Geser elemen untuk menutup ruang kosong
+                    
                     for (int i = indexHapus; i < jumlahData - 1; i++) {
                         mhs[i] = mhs[i + 1];
                     }
@@ -236,7 +236,7 @@ int partisiNIM(mahasiswa* arr, int low, int high) {
         }
     } while (pilihan != 7);
 
-    // Dealokasi memori biar nggak bocor
+    // Dealokasi memori 
     delete[] mhs; 
     
     return 0;
